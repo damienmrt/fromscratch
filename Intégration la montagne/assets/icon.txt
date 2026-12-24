@@ -1,0 +1,7 @@
+fb : <i class="fa-solid fa-circle-arrow-down"></i>
+
+twitter : <i class="fa-brands fa-twitter"></i>
+
+insta : <i class="fa-brands fa-instagram"></i>
+
+link : <i class="fa-solid fa-link"></i>

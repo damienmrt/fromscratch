@@ -1,0 +1,353 @@
+@font-face {
+  font-family: "merri";
+  src: url(/assets/fonts/Merriweather_24pt-Light.ttf);
+}
+@font-face{
+  font-family: "inter";
+  src: url(/assets/fonts/Inter_18pt-ExtraBold.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+li{
+  list-style: none;
+}
+body{
+  background: url(/assets/img/bg.jpg) fixed center no-repeat;
+  text-align: center;
+  font-family: "merri";
+  max-width: 1300px;
+  margin: 0 auto;
+  font-size: 16px;
+}
+
+button{
+  margin: 15px 0;
+  padding: 7px 20px;
+  border-radius: 2px;
+  border: 1px solid black;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  background-color: white;
+}
+
+header{
+  min-height: 100vh;
+  color: rgb(241, 241, 241);
+  position: relative;
+
+  .header-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    h1{
+      font-size: 4rem;
+      letter-spacing: 6px;
+      font-family: "inter";
+      text-transform: uppercase;
+
+      @media screen and (max-width:700px){
+        font-size: 2.5rem;
+      }
+    }
+    p{
+      font-family: "merri";
+      font-style: italic;
+      margin: 40px auto 60px;
+      width: 85%;
+
+      @media screen and (max-width:700px){
+        font-size: 0.8rem;
+      }
+    }
+    #icon{
+      color: white;
+      font-size: 30px;
+    }
+  }
+  nav{
+    display: flex;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.271);
+    color: rgb(241, 241, 241);
+    width: 85%;
+    height: 65px;
+    z-index: 100;
+    position: absolute;
+    bottom: 0;
+    text-transform: uppercase;
+    font-family: "inter";
+    left: 50%;
+    transform: translateX(-50%);
+    letter-spacing: 1px;
+    
+    ul{
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .nav-left{
+      &:hover li:not(:hover){
+        background: none;
+        color: white;
+      }
+
+      li{
+        height: 100%;
+        font-size: 0.7rem;
+        padding: 0 15px;
+        font-weight: 100;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+
+        @media screen and (max-width:700px){
+          font-size: 0.5rem;
+        }
+
+        &:first-child{
+          background: white;
+          color: rgb(29, 29, 29);
+        }
+        &:hover{
+          background: white;
+          color: rgb(29, 29, 29);
+        }
+      }
+    }
+    .nav-right{
+      font-size: 1.1rem;
+      min-width: 100px;
+      width: 25%;
+      max-width: 300px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-right: 10px;
+
+      @media screen and (max-width:700px){
+        display: none;
+      }
+
+      li{
+        transition: 0.25s;
+        cursor: pointer;
+
+        &:hover{
+          transform: scale(1.3);
+        }
+      }
+    }
+  }
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0 40px 0;
+  background: white;
+  color: rgb(96, 96, 96);
+  width: 85%;
+  margin: 0 auto;
+  
+  .style{
+    font-size: 0.7rem;
+    position: relative;
+    display: block;
+    font-style: italic;
+    
+    &::before, &::after{
+      position: absolute;
+      content: "";
+      background: rgba(128, 127, 127, 0.334);
+      width: 37%;
+      height: 1px;
+      top: 50%;
+      transform: translateY(-50%);
+      
+      @media screen and (max-width: 700px)  {
+        width: 30%;
+      }
+      @media screen and (max-width: 700px)  {
+        width: 24%;
+      }
+    }
+    &::before{
+      left: 0;
+    }
+    &::after{
+      right: 0;
+    }
+  }
+  h2{
+    padding: 20px 0 15px;
+    text-transform: uppercase;
+    color: black;
+    font-family: "inter";
+    font-size: 3rem;
+    width: 90%;
+
+    @media screen and (max-width:700px){
+      font-size: 1.5rem;
+    }
+  }
+  p{
+    font-size: 0.7rem;
+    width: 60%;
+    margin: 30px auto;
+    line-height: 35px
+  }
+  .img1{
+    width: 80%;
+    margin-top: 20px;
+  }
+  button{
+    margin: 50px 0 90px;
+  }
+}
+.container1{
+  border-top: 1px solid rgba(122, 122, 122, 0.663);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  width: 85%;
+  @media screen and (max-width:500px){
+    display: flex;
+    flex-direction: column;
+  }
+  p{
+    font-size: 0.7rem;
+    padding: 15px 25px;
+    font-style: italic;
+    color: rgb(96, 96, 96);
+  }
+  h3{
+    margin: 0 auto;
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: black;
+    font-family: "inter";
+    width: 50%;
+    line-height: 30px;
+  }
+  .img2{
+    width: 85%;
+    margin: 10px 0;
+  }
+  .container-left{
+    border-right: 1px solid rgba(122, 122, 122, 0.663);
+  }
+}
+
+footer{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  margin: 30px auto 70px;
+  width: 85%;
+  min-height: 640px;
+  background: rgb(191, 190, 190);
+  font-size: 0.8rem;
+  
+  @media  screen and (max-width:700px){
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  label, h4{
+    text-transform: uppercase;
+    font-family: "inter";
+  }
+  
+  form{
+    display: grid;
+    gap: 18px;
+    padding: 60px 50px;
+    grid-template-rows: 18px 45px 18px 45px 18px 200px 1fr;
+    @media screen and (max-width:700px){
+      border-bottom: 1px solid gray;
+    }
+    label{
+      display: flex;
+      align-items: flex-end;
+      font-size: 0.7rem;
+      color: rgb(63,63,63);
+    }
+    input[type=text], textarea{
+      border-radius: 5px;
+      border: 1px solid gray;
+      background: none;
+      resize: none;
+    }
+  }
+    .info-contact{
+      display: grid;
+      grid-template-rows: 1fr 1fr 1fr 1fr;
+      border-left: 1px solid gray ;
+      
+    }
+  .adress{
+    border-bottom: 1px solid gray;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: center;
+  }
+  p{
+    font-size: 0.8rem;
+    line-height: 26px;
+    color: gray;
+    text-align: left;
+
+    @media screen and (max-width:450px){
+      font-size: 0.6rem;
+    }
+  }
+  h4{
+    color: rgb(63, 63, 63);
+    font-size: 0.7rem;
+    padding-left: 20px;
+    text-align: left;
+  }
+  .social{
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: center;
+    justify-content: center;
+    ul{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    i{
+      color: rgb(68, 68, 68);
+
+      &:hover{
+        transform: scale(1.2);
+
+      }
+    }
+    li{
+      border: 1px solid gray;
+      border-radius: 150px;
+      width: 30px;
+      height: 30px;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;    
+    }
+  }
+}

@@ -1,0 +1,35 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+}
+.box-mouse{
+  position: absolute;
+  content: "";
+  background: pink;
+  height: 15px;
+  width: 15px;
+  border-radius: 7px;
+}
+
+.box-coutour{
+  position: absolute;
+  content: "";
+  background: rgb(255, 74, 104);
+  height: 50px;
+  width: 50px;
+  top: 50px;
+  border-radius: 25px;
+}
+
+.box-global{
+  position: absolute;
+  content: "";
+  background: rgb(255, 0, 43);
+  height: 100px;
+  width: 100px;
+  border-radius: 50px;
+}

@@ -1,0 +1,354 @@
+@font-face {
+  font-family: "allura";
+  src: url(/assets/fonts/Allura-Regular.ttf);
+}
+@font-face {
+  font-family: "poppins";
+  src: url(/assets/fonts/Poppins-Medium.ttf);
+}
+@font-face {
+  font-family: "roboto";
+  src: url(/assets/fonts/Roboto-Light.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "roboto";
+  font-size: 1rem;
+  color: rgb(244, 244, 244);
+  background: rgb(51, 51, 51);
+}
+
+ul {
+  list-style: none;
+}
+
+header {
+  text-align: center;
+  background: url(/assets/img/bg-slider-06.jpg) center no-repeat;
+  min-height: 100vh;
+  color: rgb(244, 244, 244);
+}
+header nav {
+  margin: 0 10%;
+  display: grid;
+  grid-template-columns: 15% 70% 10%;
+}
+header nav p {
+  font-family: "allura";
+  font-size: 2rem;
+}
+header nav .menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 100%;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+header nav .icon {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  height: 100%;
+}
+header nav .icon i {
+  font-size: 0.7rem;
+}
+header h2 {
+  color: rgba(231, 111, 37, 0.666);
+  font-family: "allura";
+  font-size: 3rem;
+  font-weight: 100;
+  margin: 140px 0 0;
+}
+header h1 {
+  text-transform: uppercase;
+  font-size: 4rem;
+  font-family: "poppins";
+  letter-spacing: 10px;
+}
+header .img1 {
+  width: 20px;
+  margin: 30px 0;
+}
+header p {
+  color: rgba(223, 223, 223, 0.8);
+  letter-spacing: 2px;
+}
+
+main .section1 {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  text-align: center;
+  background: rgb(219, 219, 219);
+}
+main .section1 .container-left {
+  padding: 0 20px;
+  background: rgb(219, 219, 219);
+  border: rgba(231, 111, 37, 0.666) dashed;
+  margin: 10px;
+  display: grid;
+  grid-template-rows: 10% 10% 10% 20% 30% 10%;
+  justify-items: center;
+  align-items: center;
+}
+main .section1 .container-left h3 {
+  color: rgba(231, 111, 37, 0.666);
+  font-family: "allura";
+  font-size: 1.5rem;
+  font-weight: 100;
+  text-transform: capitalize;
+}
+main .section1 .container-left h4 {
+  color: rgb(21, 21, 21);
+  text-transform: uppercase;
+  font-family: "poppins";
+}
+main .section1 .container-left .logo {
+  width: 24px;
+}
+main .section1 .container-left p {
+  font-family: "roboto";
+  color: rgb(106, 106, 106);
+  font-size: 0.8rem;
+}
+main .section1 .container-left .logo1 {
+  width: 80px;
+  border-radius: 40px;
+  background: white;
+}
+main .section1 .container-left span {
+  font-family: "poppins";
+  color: rgb(21, 21, 21);
+  font-weight: 600;
+}
+main .section1 .img2 {
+  width: 100%;
+}
+main .section2 {
+  padding: 0 18%;
+  height: 800px;
+  background-position: center 250px;
+  background-size: 100% 70%;
+  background-repeat: no-repeat;
+  background-image: url(/assets/img/bg-menu-01.jpg);
+}
+main .section2 .title1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+main .section2 .title1 h4 {
+  margin: 40px 0 20px;
+  color: rgba(231, 111, 37, 0.666);
+  font-family: "allura";
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  font-weight: 100;
+  font-size: 2rem;
+}
+main .section2 .title1 img {
+  width: 25px;
+}
+main .section2 .plat {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 20px 0;
+}
+main .section2 li {
+  padding-bottom: 5px;
+  border-bottom: 1px solid white;
+  text-transform: capitalize;
+}
+main .section2 li:hover {
+  background: rgba(223, 223, 223, 0.8);
+  color: rgb(51, 51, 51);
+  transition: 2s;
+  border-radius: 25px;
+  height: 25px;
+  width: 100px;
+  text-align: center;
+  border: none;
+}
+main .section2 .container-carte {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: 25% 25% 25% 25%;
+  row-gap: 3px;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  background: rgb(244, 244, 244);
+  padding: 10px;
+  border-top: 4px solid rgba(231, 111, 37, 0.666);
+}
+main .section2 .container-carte .carte {
+  display: grid;
+  grid-template-columns: 30% 1fr 15%;
+  align-items: center;
+  justify-items: start;
+  border-bottom: 1px dashed rgba(125, 125, 125, 0.777);
+  width: auto;
+  height: 120px;
+}
+main .section2 .container-carte .carte img {
+  border-radius: 50px;
+  width: 80px;
+  transition: transform 1s ease;
+}
+main .section2 .container-carte .carte img:hover {
+  transform: scale(1.2);
+}
+main .section2 .container-carte .carte h5 {
+  color: rgb(21, 21, 21);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+main .section2 .container-carte .carte p {
+  color: rgb(51, 51, 51);
+  text-transform: capitalize;
+  font-size: 0.7rem;
+}
+main .section2 .container-carte .carte span {
+  color: rgba(231, 111, 37, 0.666);
+  font-weight: 600;
+}
+main .section2 .container-carte .carte .description {
+  margin-left: 5px;
+}
+main .section3 {
+  margin-top: 100px;
+  padding: 0 10%;
+  display: grid;
+  grid-template-columns: 30% 70%;
+  text-align: center;
+}
+main .section3 .container-resv-left {
+  background: rgb(8, 8, 8);
+  padding: 20px;
+}
+main .section3 .container-resv-left .reservation {
+  border: 1px dashed rgb(244, 244, 244);
+  padding: 5px;
+}
+main .section3 .container-resv-left h3 {
+  margin-top: 20px;
+  color: rgba(231, 111, 37, 0.666);
+  font-family: "allura";
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  font-weight: 100;
+  font-size: 1.5rem;
+}
+main .section3 .container-resv-left h4 {
+  text-transform: uppercase;
+  font-family: "poppins";
+  letter-spacing: 2px;
+}
+main .section3 .container-resv-left img {
+  width: 20px;
+  margin: 10px 0 30px;
+}
+main .section3 .container-resv-left h5 {
+  text-transform: uppercase;
+  color: rgba(231, 111, 37, 0.666);
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+main .section3 .container-resv-left p {
+  font-size: 0.7rem;
+  margin-bottom: 30px;
+}
+main .section3 .container-resv-right {
+  padding: 60px 0 20px;
+  background: rgb(244, 244, 244);
+}
+main .section3 .container-resv-right .title2 {
+  margin-bottom: 0 0 40px;
+}
+main .section3 .container-resv-right h3 {
+  color: rgba(231, 111, 37, 0.666);
+  font-family: "allura";
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  font-weight: 100;
+  font-size: 2rem;
+}
+main .section3 .container-resv-right h4 {
+  text-transform: uppercase;
+  font-family: "poppins";
+  letter-spacing: 2px;
+  font-size: 1.8rem;
+  color: rgb(8, 8, 8);
+}
+main .section3 .container-resv-right img {
+  margin-top: 20px;
+  width: 20px;
+}
+main .section3 .container-resv-right form .input {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+main .section3 .container-resv-right form input, main .section3 .container-resv-right form select {
+  width: 150px;
+  height: 30px;
+  border: none;
+  background: rgb(244, 244, 244);
+  border-bottom: 1px solid rgba(125, 125, 125, 0.777);
+}
+main .section3 .container-resv-right form input:focus, main .section3 .container-resv-right form select:focus {
+  outline: none;
+  border-bottom: 1px solid rgba(125, 125, 125, 0.777);
+}
+main .section3 .container-resv-right form button {
+  background: rgb(21, 21, 21);
+  color: rgb(244, 244, 244);
+  width: 150px;
+  height: 40px;
+  border-radius: 25px;
+  margin-top: 40px;
+  font-family: "poppins";
+  letter-spacing: 2px;
+  border: none;
+}
+main .section3 .container-resv-right form button:hover {
+  background: rgb(244, 244, 244);
+  color: rgb(21, 21, 21);
+  transition: 1s;
+  border: 1px solid rgb(21, 21, 21);
+}
+main .section4 {
+  padding: 0 12%;
+  display: grid;
+  grid-template-columns: 60% 40%;
+}
+main .section4 .left4 {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  width: 100%;
+}
+main .section4 .left4 .img3 {
+  background: url(/assets/img/event-01.jpg) center/cover;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .section4 .left4 .carre {
+  background: rgb(51, 51, 51);
+  width: 50px;
+  height: 50px;
+  text-align: center;
+}/*# sourceMappingURL=index.css.map */

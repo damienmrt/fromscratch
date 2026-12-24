@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "inter";
+  src: url(/assets/Fonts/Inter_24pt-ExtraBold.ttf);
+}
+@font-face {
+  font-family: "merri";
+  src: url(/assets/Fonts/Merriweather_24pt_SemiCondensed-Light.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+li {
+  list-style: none;
+}
+
+a, a:visited {
+  color: white;
+}
+
+body {
+  background: url(/assets/img/bg.jpg) fixed center/cover;
+  text-align: center;
+  font-family: "merri";
+  max-width: 1300px;
+  margin: 0 auto;
+}
+body:before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: black;
+  animation: animBefore 1.5s ease forwards;
+  animation-delay: 0.15s;
+}
+@keyframes animBefore {
+  to {
+    opacity: 0;
+  }
+}
+
+.btn {
+  background: none;
+  border: 2px solid rgb(16, 16, 16);
+  height: 45px;
+  width: 170px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+img {
+  width: 50%;
+}/*# sourceMappingURL=index.css.map */
