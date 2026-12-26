@@ -228,3 +228,62 @@ let arrayNumber = [4, 74, 28, 12, 1];
 `,
   )
   .join(" "); */
+
+// ---------------------
+// les dates
+// ---------------------
+
+// Dates classiques
+
+let date = new Date();
+
+// Timestamp nombre de seconde depuis ecoule depuis le 1er janvier 1970
+let timeStamp = Date.parse(date);
+//console.log(timeStamp);
+
+// IsoString
+let iso = date.toISOString();
+//console.log(date.toISOString());
+
+function dateParser(chaine) {
+  let newDate = new Date(chaine).toLocaleDateString("fr-FR", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    hour: "numeric",
+    minute: "numeric",
+  });
+  return newDate;
+}
+//console.log(dateParser(date));
+//console.log(dateParser(timeStamp));
+//console.log(dateParser(iso));
+
+// ---------------------
+// Le descructuring
+// ---------------------
+
+let moreData = {
+  destVar: ["Element 1", "Element 2"],
+};
+const { destVar } = moreData; // const destVar = moreData.destVar
+//console.log(moreData.destVar);
+//console.log(destVar);
+
+let array5 = [70, 80, 90];
+let [x, y, z] = array5;
+
+//console.log(x);
+//console.log(y);
+//console.log(z);
+console.log(iso);
+const dateDestructuring = (chaine) => {
+  let newDate = chaine.split("T")[0];
+  let [y, m, d] = newDate.split("-");
+  return [d, m, y].join("/");
+};
+console.log(dateDestructuring(iso));
+
+// ---------------------
+// Les datasets
+// ---------------------
